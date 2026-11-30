@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "aggiornato": "27/11/2026",
+ "aggiornato": "01/12/2026",
  "cartella": "BepInEx/plugins/BeppEmre",
  "comune": {
   "versione": "2026.11.24",
@@ -592,27 +592,63 @@
    "numero": 10,
    "nome": "Loda e Critica",
    "cartella": "FM27 - Plugin 10 - Loda e Critica",
-   "versione": "1.0.0",
+   "versione": "1.1.0",
    "descrizione": "In Allenamento individuale, vista Riassunto: loda o critica in un colpo i giocatori spuntati, oppure chi ha il voto dell'allenamento da una soglia in su o sotto. Prima mostra l'elenco da confermare, poi usa il dialogo vero del gioco giocatore per giocatore; chi è già stato lodato/criticato o non ha il voto viene saltato e spiegato nel riepilogo.",
    "facoltativo": true,
    "automatico": false,
-   "data": "24/11/2026",
+   "data": "01/12/2026",
    "gioco": {
     "steamBuild": "26797085"
    },
    "pacchetto": {
-    "asset": "14c7a374b3d3_plugin10.zip",
-    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/14c7a374b3d3_plugin10.zip",
-    "dimensione": 65570,
-    "sha256": "14c7a374b3d3c0b54c398078cd906e0f0bcdd61971ce8517033630091aeab889"
+    "asset": "a9bd22400bec_plugin10.zip",
+    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/a9bd22400bec_plugin10.zip",
+    "dimensione": 66905,
+    "sha256": "a9bd22400bec27ff929d9b0f59d876d7639a6bbabf02e5609b4f056fbb3ec6d2"
    },
    "file": {
-    "FM27 - Plugin 10 - Loda e Critica/BeppEmre-FM27-Plugin10-LodaCritica.dll": "31fc43472d9766940cf4c71186aac463854e53475f6c54232359bea86eb79244",
-    "FM27 - Plugin 10 - Loda e Critica/plugin.json": "72ee4f08c33beef71862638cc0fd6716df597fe6cef6dcc0ee9eca74a60215d8",
-    "FM27 - Plugin 10 - Loda e Critica/LEGGIMI.txt": "0c7dbf2f78075b3b097c43b464fc424971328203808d8885eb445854351d95e6"
+    "FM27 - Plugin 10 - Loda e Critica/BeppEmre-FM27-Plugin10-LodaCritica.dll": "2226cad9bb6ddb92264289e75a5443690dc29bfea4cd7517fa853b053704c21b",
+    "FM27 - Plugin 10 - Loda e Critica/plugin.json": "c979f86dde5376670a429fe755acd3d8ca3be7cfada15d52c8fdf1559f48949f",
+    "FM27 - Plugin 10 - Loda e Critica/LEGGIMI.txt": "0f9f0c00ca3bfc222dc04ddaf0454bb40d0389b40314851097f78540b69c272d"
    },
-   "sorgenti": "6d522492074a4500a31b29df8c3a8bc2c91539e941fc36cbf52ed5fe999cb890",
-   "anteprime": []
+   "sorgenti": "fe04b89bb2f88011f3d578b99cb6d8212f373a3eb345e16b9222c4898433c1b3",
+   "anteprime": [
+    {
+     "asset": "7cbe775d5900_plugin10-1.jpg",
+     "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/7cbe775d5900_plugin10-1.jpg",
+     "dimensione": 217547,
+     "sha256": "7cbe775d590053c79b12923b0f7c6546f7e57dd5e7774c791b4e23ba6b5e4475",
+     "sorgente_sha256": "29b0403860f7db1c9c02fdf0c091fe2a770d681420f8714d49b39c192eb4c498"
+    },
+    {
+     "asset": "f23ee13319a0_plugin10-2.jpg",
+     "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/f23ee13319a0_plugin10-2.jpg",
+     "dimensione": 219870,
+     "sha256": "f23ee13319a0678d0d6e25ad4517eee5800a0dd2cab59c55a11235cce6623af6",
+     "sorgente_sha256": "4f0b702cb85523e69ec441f2dfde34c5e86fa496099b260445e5644b27f9c0a3"
+    },
+    {
+     "asset": "a3709d0be47f_plugin10-3.jpg",
+     "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/a3709d0be47f_plugin10-3.jpg",
+     "dimensione": 147163,
+     "sha256": "a3709d0be47f47ddbcf9a79adb548454100d8ceae19a4edeb7e4ed753fe4ec35",
+     "sorgente_sha256": "b4680d04e314271e37df995075c8e3d8faf71616117e44c6a190891d6e31e7a9"
+    },
+    {
+     "asset": "253278faffe6_plugin10-4.jpg",
+     "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/253278faffe6_plugin10-4.jpg",
+     "dimensione": 214332,
+     "sha256": "253278faffe6fd3b3b7e960c48b9c2b7a2a5fa2407f0c161112709adec0cb073",
+     "sorgente_sha256": "044325f449cfa52dbfd4f7ca539f7c10ec7280498867a1c2428ce1be829c4140"
+    },
+    {
+     "asset": "1fda312eab24_plugin10-5.jpg",
+     "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/1fda312eab24_plugin10-5.jpg",
+     "dimensione": 154304,
+     "sha256": "1fda312eab2471ad84f5ffaf3902a0cbc96ce7d712651197dc2c27fee87edef4",
+     "sorgente_sha256": "16943cf02e815e04401969c79827aa8051caa805c7f75830328767f0d44029cb"
+    }
+   ]
   },
   {
    "id": "auto99",
