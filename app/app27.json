@@ -1,13 +1,13 @@
 {
  "formato": 1,
- "versione": "2.0.2",
+ "versione": "2.0.3",
  "data": "01/12/2026",
- "note": "Funziona anche con altre mod installate; al passo 5 si vedono tutti i plugin",
+ "note": "Titolo della skin più pulito nel controllo aggiornamenti",
  "exe": {
   "nome": "FM27 App Skin BeppEmre + Plugin.exe",
   "dimensione": 11384832,
-  "sha256": "8d68a986f48de40aa2f9e70efe2afaf62dc1bd91a7beef10eeb45b26a8983209",
-  "asset": "8d68a986f48d_FM27-App.exe",
-  "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/app/8d68a986f48d_FM27-App.exe"
+  "sha256": "28c861ec89379efc4fe84e7f0d3d8f75dca3189a97c050f1302b9670159823c5",
+  "asset": "28c861ec8937_FM27-App.exe",
+  "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/app/28c861ec8937_FM27-App.exe"
  }
 }
