@@ -1,8 +1,8 @@
 {
  "formato": 1,
  "skin": "BeppEmre Skin V 2.0",
- "versione": "3.5",
- "data": "30/11/2026",
+ "versione": "3.6",
+ "data": "01/12/2026",
  "gioco": {
   "versione": "27.1.1",
   "steamBuild": "26797085"
@@ -108,10 +108,10 @@
   },
   {
    "nome": "ui-styles_assets_default.bundle",
-   "dimensione": 10626899,
-   "sha256": "8c43f3fd1a864f09c39a7936044ac9f7eb9c74f9f5820d71070a5905b46fb9f8",
-   "asset": "8c43f3fd1a86_ui-styles_assets_default.bundle",
-   "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/skin/8c43f3fd1a86_ui-styles_assets_default.bundle"
+   "dimensione": 10630706,
+   "sha256": "aed7e0a8c766802e6d8f5e6fc134fe8ef4592be0f3a1dbb3ddc025042c96dfb8",
+   "asset": "aed7e0a8c766_ui-styles_assets_default.bundle",
+   "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/skin/aed7e0a8c766_ui-styles_assets_default.bundle"
   },
   {
    "nome": "ui-tablefactories_assets_all.bundle",
@@ -137,23 +137,23 @@
   {
    "nome": "ui-tileslayouts_assets_all.bundle",
    "dimensione": 942739,
-   "sha256": "7c6742c566a8954213c8c9281a734b7f98a322d2079c6f7c34aa2439402947d3",
-   "asset": "7c6742c566a8_ui-tileslayouts_assets_all.bundle",
-   "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/skin/7c6742c566a8_ui-tileslayouts_assets_all.bundle"
+   "sha256": "df6cf872124c94b3b8ebd013a176f9c4eaed6743be4ab628b11266c1ea7c3919",
+   "asset": "df6cf872124c_ui-tileslayouts_assets_all.bundle",
+   "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/skin/df6cf872124c_ui-tileslayouts_assets_all.bundle"
   },
   {
    "nome": "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle",
-   "dimensione": 9541298,
-   "sha256": "d00a638907873db618c4cf55c6c0d293a07d8ab79482cdd6f9cecd44311a6f73",
-   "asset": "d00a63890787_ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle",
-   "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/skin/d00a63890787_ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle"
+   "dimensione": 9542125,
+   "sha256": "c2427319a2e1d802205144fcde5976da61dd946414e58a772f9149ee783748bd",
+   "asset": "c2427319a2e1_ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle",
+   "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/skin/c2427319a2e1_ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle"
   },
   {
    "nome": "ui-visualtreeassets_assets_globalvisualtreeassetpreload.bundle",
-   "dimensione": 3788383,
-   "sha256": "11f06e230fb674079432ae6ce12f27888e15713ef1399516d967d1346f880a03",
-   "asset": "11f06e230fb6_ui-visualtreeassets_assets_globalvisualtreeassetpreload.bundle",
-   "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/skin/11f06e230fb6_ui-visualtreeassets_assets_globalvisualtreeassetpreload.bundle"
+   "dimensione": 3789952,
+   "sha256": "6d3bb50d982df5112b371f454bb838a24aefa23ad3a9a976fddf229f02c3ed74",
+   "asset": "6d3bb50d982d_ui-visualtreeassets_assets_globalvisualtreeassetpreload.bundle",
+   "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/skin/6d3bb50d982d_ui-visualtreeassets_assets_globalvisualtreeassetpreload.bundle"
   },
   {
    "nome": "ui-visualtreeassets_assets_introvisualtreeassetpreload.bundle",
