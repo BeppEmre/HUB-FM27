@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "aggiornato": "01/12/2026",
+ "aggiornato": "05/12/2026",
  "cartella": "BepInEx/plugins/BeppEmre",
  "comune": {
   "versione": "2026.11.24",
@@ -20,26 +20,26 @@
    "numero": 0,
    "nome": "Banner YouTube",
    "cartella": "FM27 - Plugin 00 - Banner",
-   "versione": "1.0.2",
+   "versione": "3.0.0",
    "descrizione": "",
    "facoltativo": false,
    "automatico": true,
-   "data": "21/11/2026",
+   "data": "05/12/2026",
    "gioco": {
     "steamBuild": "26797085"
    },
    "pacchetto": {
-    "asset": "acc0b7669008_auto00.zip",
-    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/acc0b7669008_auto00.zip",
-    "dimensione": 69748,
-    "sha256": "acc0b76690084674e2e0def04f2b929ec8fa50847ac92da9417bc9291c552433"
+    "asset": "f5059e45a9e2_auto00.zip",
+    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/f5059e45a9e2_auto00.zip",
+    "dimensione": 79532,
+    "sha256": "f5059e45a9e22f66b89b4f9d779d70ea250bcec2e74c87e2331dc25a11f410d7"
    },
    "file": {
-    "FM27 - Plugin 00 - Banner/BeppEmre-FM27-Plugin00-Banner.dll": "2859c87188fcaf03703b3d08a6992e111be8705500aba4447a8f1affcd44c54d",
-    "FM27 - Plugin 00 - Banner/plugin.json": "c1db3e63bb972e94ad143c523c9bafb11a6c8407dd6bb3a72b22ae088a27ed95",
-    "FM27 - Plugin 00 - Banner/LEGGIMI.txt": "1eb704c13a56403d09c974fbfe0d0718efbb65ae92cf9b3a38da95804b25f326"
+    "FM27 - Plugin 00 - Banner/BeppEmre-FM27-Plugin00-Banner.dll": "38b9be1c6e7ae97d214824fb53a30a3095b8cf0bcf193713616376f3f68d9d57",
+    "FM27 - Plugin 00 - Banner/plugin.json": "d8f5350683462d568ed49e80ed1413fbfa3e7b2656e097e8994e3a3748a59df1",
+    "FM27 - Plugin 00 - Banner/LEGGIMI.txt": "9a6c7d5126f76976911b20faae536624a2cf3c0e2fcfbaa78f7d1cbf93a2b439"
    },
-   "sorgenti": "71ef8c50664cd80d9ecf338dac8a92b4b7caf844f9385914cac00dc9dd76c79e",
+   "sorgenti": "5a284f342b7220eadbadd1527245bee58d8b7b0f67f2786f6242c87ee0a3adbc",
    "anteprime": []
   },
   {
@@ -47,26 +47,26 @@
    "numero": 0,
    "nome": "Volto dell'allenatore",
    "cartella": "FM27 - Plugin 00 - Volto",
-   "versione": "1.0.2",
+   "versione": "3.0.0",
    "descrizione": "La tua foto al posto del volto del tuo allenatore. Si vede nel tuo profilo, in Società > Profilo e dove compare il tuo primo piano. La foto la prepari qui sopra.",
    "facoltativo": true,
    "automatico": false,
-   "data": "21/11/2026",
+   "data": "05/12/2026",
    "gioco": {
     "steamBuild": "26797085"
    },
    "pacchetto": {
-    "asset": "d722b35c202f_plugin00.zip",
-    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/d722b35c202f_plugin00.zip",
-    "dimensione": 28931,
-    "sha256": "d722b35c202f6535e7f8a63a4c7aecb16ed2ce48099576aa4b8b889f6e40e989"
+    "asset": "f5f74c00f72b_plugin00.zip",
+    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/f5f74c00f72b_plugin00.zip",
+    "dimensione": 29123,
+    "sha256": "f5f74c00f72b6b4b1f4dbab1ae0b56b7230831241e4d94cdb69ed429c5c23d19"
    },
    "file": {
-    "FM27 - Plugin 00 - Volto/BeppEmre-FM27-Plugin00-Volto.dll": "18f43a2094c31080d36288bd22b431f07227371128de8b54dcd06f6507486790",
-    "FM27 - Plugin 00 - Volto/plugin.json": "52e64e4127175328e82a29958dda498eae32e7a09bf17d282bc240638357cdb5",
-    "FM27 - Plugin 00 - Volto/LEGGIMI.txt": "d9826ea4a40ca10637afebb1c9054b5e341774ec87cdbc6422e26190e9939270"
+    "FM27 - Plugin 00 - Volto/BeppEmre-FM27-Plugin00-Volto.dll": "aa2634e0b31d69cb6b65c9464df023fc0c5768d6b76c35b466a8f29fc2391298",
+    "FM27 - Plugin 00 - Volto/plugin.json": "a34e0631a8316b3c905e50081ab29fde24e9824119474aecaf0f1aa29b31223c",
+    "FM27 - Plugin 00 - Volto/LEGGIMI.txt": "ee64cc763add030400705c52df6b562fb092c922d6dd8316aceb55d2b9406c38"
    },
-   "sorgenti": "f4d7c3f8b7b2047a4c029723b927e19a66018c0638569f8533749b0870929804",
+   "sorgenti": "b1fd67801a51e13a427609ea6a9914e3f2115a9392035d903d7853dbfd5fa94a",
    "anteprime": []
   },
   {
@@ -74,26 +74,26 @@
    "numero": 1,
    "nome": "Anelli di condizione e forma",
    "cartella": "FM27 - Plugin 01 - Condizione e forma",
-   "versione": "1.0.7",
+   "versione": "3.0.0",
    "descrizione": "Condizione, forma partita e freschezza diventano anelli colorati con il valore al centro (TOP quando è al massimo, INF se è infortunato), in rosa, tattica, partita e profilo. Nelle classifiche la forma delle squadre diventa una fila di icone: vittoria, pareggio, sconfitta.",
    "facoltativo": true,
    "automatico": false,
-   "data": "23/11/2026",
+   "data": "05/12/2026",
    "gioco": {
     "steamBuild": "26797085"
    },
    "pacchetto": {
-    "asset": "22b6cf8610dd_plugin01.zip",
-    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/22b6cf8610dd_plugin01.zip",
-    "dimensione": 55850,
-    "sha256": "22b6cf8610dd00795c19535772401abf85d5303af31a813b7faf8f7b73e42c6c"
+    "asset": "ed68998ef85a_plugin01.zip",
+    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/ed68998ef85a_plugin01.zip",
+    "dimensione": 66828,
+    "sha256": "ed68998ef85a56affc560a4beef49b03d45a82d3f850f3ac3c35349caa19ab8d"
    },
    "file": {
-    "FM27 - Plugin 01 - Condizione e forma/BeppEmre-FM27-Plugin01-CondizioneForma.dll": "aac469f07c67c8673fd4b899e08591262e5b768bdaee67e68d99347dd5e5e9ba",
-    "FM27 - Plugin 01 - Condizione e forma/plugin.json": "27640dcdbb955efa55989a4f3e7138788998c58e08ce6628e0d0c5138b02ff61",
-    "FM27 - Plugin 01 - Condizione e forma/LEGGIMI.txt": "57b6ebf4a6b1bd207510ebdb976008bfa17fb4bb256a3f7906f7498165851407"
+    "FM27 - Plugin 01 - Condizione e forma/BeppEmre-FM27-Plugin01-CondizioneForma.dll": "5136e7a8627ea036cb5388fec8b7f36a4a897939c7faa17ad2c3b687590ed1b7",
+    "FM27 - Plugin 01 - Condizione e forma/plugin.json": "679a48875af6dbccea19397107b30668f740e5df548902b693148f464cb20d8e",
+    "FM27 - Plugin 01 - Condizione e forma/LEGGIMI.txt": "cd95dd992d2a689f258be2b78f332c56c581fc59831097a42fbbf6a3489cf33c"
    },
-   "sorgenti": "19b860f937562a4344b15105f1b547b5de107ebc10024b1137cda766fcea2229",
+   "sorgenti": "dd990ceba6eb8a7676fb88ae3b5cc0512cc99126d459806f97fb2266331f4688",
    "anteprime": [
     {
      "asset": "c0e79bdf6ff9_plugin01-1.jpg",
@@ -123,26 +123,26 @@
    "numero": 2,
    "nome": "Foto stadi e città",
    "cartella": "FM27 - Plugin 02 - Foto stadi",
-   "versione": "1.3.2",
+   "versione": "3.0.0",
    "descrizione": "La foto dello stadio vero nella pagina della società e nel calendario, dietro la partita scelta. Nella pagina della società, la foto scorre: stadio esterno, stadio interno e città del club (quelle che hai nei tuoi pacchetti); nel calendario esterno e interno. Con la freccia del mouse sopra la foto si ferma, con un clic si apre grande. Lo stadio si riconosce dal suo numero nel gioco, quindi va con qualunque pacchetto di foto e qualunque No Fake. Se manca la foto compare una foto di riserva (anche per gli stadi nuovi costruiti in carriera).",
    "facoltativo": true,
    "automatico": false,
-   "data": "24/11/2026",
+   "data": "05/12/2026",
    "gioco": {
     "steamBuild": "26797085"
    },
    "pacchetto": {
-    "asset": "704029ec556e_plugin02.zip",
-    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/704029ec556e_plugin02.zip",
-    "dimensione": 3251595,
-    "sha256": "704029ec556ee1ba17b2c6acf23d6c83a8fcba21265dfba1c148b6111e8f5f34"
+    "asset": "72c5196ddaef_plugin02.zip",
+    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/72c5196ddaef_plugin02.zip",
+    "dimensione": 3259658,
+    "sha256": "72c5196ddaef6fb63fd29ec69b82ab740c00731b05b952121546a9936f140bcc"
    },
    "file": {
-    "FM27 - Plugin 02 - Foto stadi/BeppEmre-FM27-Plugin02-FotoStadi.dll": "6b5af01dc9b98b8cd49866cd248b27079c90ada83edf17f784272c8bf3371516",
-    "FM27 - Plugin 02 - Foto stadi/plugin.json": "d7e8a1647a80d23d92509929fc70d71adad9c11b29e75dce6f425786df58956b",
-    "FM27 - Plugin 02 - Foto stadi/LEGGIMI.txt": "b2290531b6ef5ede68005103b9a66e068b523c7eaddf387fbf22ac6e4e3515c5"
+    "FM27 - Plugin 02 - Foto stadi/BeppEmre-FM27-Plugin02-FotoStadi.dll": "b9d9f2157c26fb3278e75844ee9fef130ac08f751d16a299b582513b5cc94207",
+    "FM27 - Plugin 02 - Foto stadi/plugin.json": "f348b5becc3ed400f5b26daf367f17df0142ecf4cce4fbe99db4e30e90a03ae7",
+    "FM27 - Plugin 02 - Foto stadi/LEGGIMI.txt": "59d1ca7d99ecb1ca02cf8c6e20b3539c9126c10bf70df093771e833f4a89d87c"
    },
-   "sorgenti": "351196e5c45e5af99f2f1508b6cf365132c6dae19ea37c152da93f6cf73cbb29",
+   "sorgenti": "6f92f5bc6f322e402c1b9f4aac74318d0b214dcb8f6a39d93450d207c8d81c21",
    "anteprime": [
     {
      "asset": "73c96c64b9c8_plugin02-1.jpg",
@@ -193,26 +193,26 @@
    "numero": 3,
    "nome": "Grafici finanze e storia campionato",
    "cartella": "FM27 - Plugin 03 - Storia e finanze",
-   "versione": "1.0.6",
+   "versione": "3.0.0",
    "descrizione": "La storia del club a colpo d'occhio: le ultime 20 stagioni come barre colorate con posizione, divisione, scudetti, promozioni e retrocessioni. I conti della società diventano grafici chiari e colorati: incassi, spese, saldo, stipendi, debiti e budget, ovunque compaiano nel gioco.",
    "facoltativo": true,
    "automatico": false,
-   "data": "23/11/2026",
+   "data": "05/12/2026",
    "gioco": {
     "steamBuild": "26797085"
    },
    "pacchetto": {
-    "asset": "643189251216_plugin03.zip",
-    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/643189251216_plugin03.zip",
-    "dimensione": 101375,
-    "sha256": "64318925121616351cb684af0690d3a062a103ebc4e40078e2ea1a8c05e4acf0"
+    "asset": "ed42be1a9e53_plugin03.zip",
+    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/ed42be1a9e53_plugin03.zip",
+    "dimensione": 110003,
+    "sha256": "ed42be1a9e53538b5f9f4d7ddb8d0d3f3eba30ffeb643f659cdc9f74ce936ccf"
    },
    "file": {
-    "FM27 - Plugin 03 - Storia e finanze/BeppEmre-FM27-Plugin03-StoriaFinanze.dll": "090417ff2b4a2103dbacfad63f77a4097bcc162159d896b64383d477ba2923fb",
-    "FM27 - Plugin 03 - Storia e finanze/plugin.json": "d71aab77d27976cb8c7eab3aeb137c4824f436e8b3dbd200859e5bafe98f10dd",
-    "FM27 - Plugin 03 - Storia e finanze/LEGGIMI.txt": "702364552016765c2d79e5ca8c86b7550255013df9c29948d45ad2f68d33891e"
+    "FM27 - Plugin 03 - Storia e finanze/BeppEmre-FM27-Plugin03-StoriaFinanze.dll": "54200e63d7a2e3bd1e26fcbd1e212514bd16c59f202445fb1bc0c08f66996e06",
+    "FM27 - Plugin 03 - Storia e finanze/plugin.json": "23acf4d076dffa2897f471e0632020acf34a1112dc979ba0fb6b65eaac05d699",
+    "FM27 - Plugin 03 - Storia e finanze/LEGGIMI.txt": "9255e73aa1879ecd2c1b9dbae3e73f69a41b91f1de1f96c36ba26ec6f3f772d6"
    },
-   "sorgenti": "a3d57b99193ffc3987327776b8b7408914c0649c483ed9bceb8ae02fdcfeae78",
+   "sorgenti": "5c3923969089fbf28eb3b0b804099a98e96f2e8e3bc835c345472979c87c6e40",
    "anteprime": [
     {
      "asset": "bd6a7f7ceff8_plugin03-1.jpg",
@@ -249,26 +249,26 @@
    "numero": 4,
    "nome": "Amichevoli multiple e filtro calendari",
    "cartella": "FM27 - Plugin 04 - Filtro calendari",
-   "versione": "2.0.4",
+   "versione": "3.0.0",
    "descrizione": "In Calendario > Incontri, una pillola per ogni competizione: un clic mostra solo quelle partite, altri clic si aggiungono. In \"Organizza amichevole\" puoi mettere in lista fino a 5 amichevoli e inviarle tutte insieme.",
    "facoltativo": true,
    "automatico": false,
-   "data": "27/11/2026",
+   "data": "05/12/2026",
    "gioco": {
     "steamBuild": "26797085"
    },
    "pacchetto": {
-    "asset": "70e06659dad1_plugin04.zip",
-    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/70e06659dad1_plugin04.zip",
-    "dimensione": 85709,
-    "sha256": "70e06659dad106a92170883ce84b482f381c0ededa9de4c97d41f096aa20b547"
+    "asset": "f771154163ae_plugin04.zip",
+    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/f771154163ae_plugin04.zip",
+    "dimensione": 93701,
+    "sha256": "f771154163ae95607872ccebb854e4754723218c667606634b2c6351a787df3d"
    },
    "file": {
-    "FM27 - Plugin 04 - Filtro calendari/BeppEmre-FM27-Plugin04-FiltroCalendari.dll": "d1a38a2c936d7613142d2a3e3fa81d595665b0de37f701d8873e34f47a17b703",
-    "FM27 - Plugin 04 - Filtro calendari/plugin.json": "ef28fa57af3a8fa255de3408403849c458efe44683da83351335d9d3e57c34b6",
-    "FM27 - Plugin 04 - Filtro calendari/LEGGIMI.txt": "077b2ce8b4fed39a7c6f34ca61c0942f01b7be2932336622614e774f8c5ec629"
+    "FM27 - Plugin 04 - Filtro calendari/BeppEmre-FM27-Plugin04-FiltroCalendari.dll": "2ca36a9a77d901476bfc0c235a508bba25015605aceaf9deef32e503d8a0027f",
+    "FM27 - Plugin 04 - Filtro calendari/plugin.json": "cb58fce8443629edd6dd7dd915d97cc941da1dcdc18270bc96afde13bc8e88c1",
+    "FM27 - Plugin 04 - Filtro calendari/LEGGIMI.txt": "3730acf8fe9e405aef609952930a3ab5583aa6214531631931807da662a2506d"
    },
-   "sorgenti": "0d5473b8754fa11443f9f1dcba014d583c9aa28bd72ea64f131a4fff1a64c528",
+   "sorgenti": "4bbbd976eae0095778e8b5579dd0b6253a3f133a6f1bb70e8d275595c59459a9",
    "anteprime": [
     {
      "asset": "1f8b9641477d_plugin04-1.jpg",
@@ -291,26 +291,26 @@
    "numero": 5,
    "nome": "Pre-Match e distinte ufficiali",
    "cartella": "FM27 - Plugin 05 - Distinte pre-partita",
-   "versione": "1.2.9",
+   "versione": "3.0.0",
    "descrizione": "Il prima della partita come in TV: la card del Matchday con lo stadio vero, la sfida in panchina e la scritta DERBY nei derby, le distinte con i reparti che entrano uno dopo l'altro e la classifica con le due squadre in campo oggi.",
    "facoltativo": true,
    "automatico": false,
-   "data": "24/11/2026",
+   "data": "05/12/2026",
    "gioco": {
     "steamBuild": "26797085"
    },
    "pacchetto": {
-    "asset": "645ad57de358_plugin05.zip",
-    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/645ad57de358_plugin05.zip",
-    "dimensione": 3314186,
-    "sha256": "645ad57de358933b3cb940a3b95a3649bbf3bf4154c9d89bfb28d7d45123a519"
+    "asset": "5e6bf487dc94_plugin05.zip",
+    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/5e6bf487dc94_plugin05.zip",
+    "dimensione": 3331769,
+    "sha256": "5e6bf487dc94e08582656029e2b20fcc0f0ea5aa8fe19c1a7ef150e041391753"
    },
    "file": {
-    "FM27 - Plugin 05 - Distinte pre-partita/BeppEmre-FM27-Plugin05-Distinte.dll": "33bcc90d8c015a5c1503448ff796928db9070e336fac96b16ef039844d391e55",
-    "FM27 - Plugin 05 - Distinte pre-partita/plugin.json": "8550cfc3eab8f4c0fc70f5dcba993bcbec3742f95e59af62d975f1208df4c59a",
-    "FM27 - Plugin 05 - Distinte pre-partita/LEGGIMI.txt": "68bf436260a8a75a1e380283715a1c0ff029c975f8eca988befdbb4339641233"
+    "FM27 - Plugin 05 - Distinte pre-partita/BeppEmre-FM27-Plugin05-Distinte.dll": "622e13df5e7c56133a98917a8e2b84401ac32c2ba46a05ec03737fe41c384163",
+    "FM27 - Plugin 05 - Distinte pre-partita/plugin.json": "c9f930b6141cda312f8e4f221d5acb3a01f8d39874f6915739fc634e2297e338",
+    "FM27 - Plugin 05 - Distinte pre-partita/LEGGIMI.txt": "952405e1a20e4af69767e2e282a4477454c90f2ee2545c1ccafb1e14e2f52750"
    },
-   "sorgenti": "94e8c8250276fa52fb363231ec60df808abe4c068cbfc9111cea051eb19886d1",
+   "sorgenti": "f38f7c0dc8bfb1794e6efa4a8ad2e010f2b985619c69e9540fb1ee800503bdde",
    "anteprime": [
     {
      "asset": "a7ec38217782_plugin05-1.jpg",
@@ -368,26 +368,26 @@
    "numero": 6,
    "nome": "Scoreboard, Popup goals, Var animato e dirette Live",
    "cartella": "FM27 - Plugin 06 - Scoreboard e popup",
-   "versione": "1.1.8",
+   "versione": "3.0.0",
    "descrizione": "La partita come in TV: il tabellone a due tessere con tempo, sigle, colori sociali, barra dei minuti, recupero e VAR; poi i popup di gol, cartellini, cambi e VAR, la diretta gol dagli altri campi e la classifica live.",
    "facoltativo": true,
    "automatico": false,
-   "data": "24/11/2026",
+   "data": "05/12/2026",
    "gioco": {
     "steamBuild": "26797085"
    },
    "pacchetto": {
-    "asset": "fdb83bf9f88d_plugin06.zip",
-    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/fdb83bf9f88d_plugin06.zip",
-    "dimensione": 18433860,
-    "sha256": "fdb83bf9f88dd229b217abc8b534059542f49bdccbe18595e4bc496196a11ac6"
+    "asset": "348fc595063b_plugin06.zip",
+    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/348fc595063b_plugin06.zip",
+    "dimensione": 18447994,
+    "sha256": "348fc595063bb641c346268e26966cb22702fc84324d94408e0147c5def3cf08"
    },
    "file": {
-    "FM27 - Plugin 06 - Scoreboard e popup/BeppEmre-FM27-Plugin06-Scoreboard.dll": "5d4e67f3002d9d11388bb29ddd25ef4cb74de299ddf7ee2582f91d76c3f5c005",
-    "FM27 - Plugin 06 - Scoreboard e popup/plugin.json": "6d978ab0540729c14975224e465645445519f8068fe74a5b9eabbbc3b9cf55df",
-    "FM27 - Plugin 06 - Scoreboard e popup/LEGGIMI.txt": "4e0eb6cd10459647e08ad94a24c6cbf8281b7863edbede4a0351a6b66f991d0a"
+    "FM27 - Plugin 06 - Scoreboard e popup/BeppEmre-FM27-Plugin06-Scoreboard.dll": "fdd255848081addef86afb84ee7a78b306fcd0d62cccc150857d156289bf550e",
+    "FM27 - Plugin 06 - Scoreboard e popup/plugin.json": "294812e2fdf8fa3a7839bba959d3a4cc53632196b197ed2cbd06e5a511049862",
+    "FM27 - Plugin 06 - Scoreboard e popup/LEGGIMI.txt": "e096fcfc7030ec8e92e24dd2543a6171808d04d35b85e74f2e011ebc92e0456d"
    },
-   "sorgenti": "928fe35782ee3a2aab343813c7006e146e260f80ede0cc655e6fc859bdc73d17",
+   "sorgenti": "629ace74b9cb827e4cf179f1d6292d088f603878808203cf425fa8585cb3fb5f",
    "anteprime": [
     {
      "asset": "64fc322c0a87_plugin06-1.jpg",
@@ -459,26 +459,26 @@
    "numero": 7,
    "nome": "Reti colorate",
    "cartella": "FM27 - Plugin 07 - Reti delle porte",
-   "versione": "1.0.4",
+   "versione": "3.0.0",
    "descrizione": "Reti delle porte vere, a maglia esagonale: in campionato i colori della squadra di casa con una trama diversa a ogni partita, nelle coppe nazionali la bandiera, nelle coppe europee le sfumature della coppa.",
    "facoltativo": true,
    "automatico": false,
-   "data": "23/11/2026",
+   "data": "05/12/2026",
    "gioco": {
     "steamBuild": "26797085"
    },
    "pacchetto": {
-    "asset": "2e3f8d560b8b_plugin07.zip",
-    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/2e3f8d560b8b_plugin07.zip",
-    "dimensione": 53627,
-    "sha256": "2e3f8d560b8bcbb08fffcd863c3e23363b39cf47e1f5c92ae38ab3b40ecd3cef"
+    "asset": "fe6e364c998d_plugin07.zip",
+    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/fe6e364c998d_plugin07.zip",
+    "dimensione": 64367,
+    "sha256": "fe6e364c998d8f26865b2e7c7161b8917099f2e705862a1d6d75f5842c38d340"
    },
    "file": {
-    "FM27 - Plugin 07 - Reti delle porte/BeppEmre-FM27-Plugin07-Reti.dll": "aaa9cc98fbc569762cbbeebe8ccbac33f4533181306e4d67e0b8a5d304b6ae4f",
-    "FM27 - Plugin 07 - Reti delle porte/plugin.json": "193e34e92d0ab61618e576d13d1db089363096250fb6a636dc3cef386f21ff15",
-    "FM27 - Plugin 07 - Reti delle porte/LEGGIMI.txt": "def080d029c5f5e8056daf7996aa09eec8a4a94c3792d1f8a0a59e1d4a637273"
+    "FM27 - Plugin 07 - Reti delle porte/BeppEmre-FM27-Plugin07-Reti.dll": "c618bc3402c7018662761eb2d878729af3c01f745c90d9631784bae1e0ce32e6",
+    "FM27 - Plugin 07 - Reti delle porte/plugin.json": "1b677a105026255b920713289d7559411eec33c3501996c5c217cb20f5deea5d",
+    "FM27 - Plugin 07 - Reti delle porte/LEGGIMI.txt": "4d14111a817453038e750c92362be5b8b50d57e4442f765ac744a98701802afb"
    },
-   "sorgenti": "a3ff588ef7fb6dfe624c49ada665721d3a6af297740ba904427ca9e208aad8ef",
+   "sorgenti": "937c833b8dbbdb84af4be4a661d7628a89c234546c3240ab764db2d27e54df47",
    "anteprime": [
     {
      "asset": "0dad2e8e2750_plugin07-1.jpg",
@@ -494,26 +494,26 @@
    "numero": 8,
    "nome": "Popup pressione e cambio modulo",
    "cartella": "FM27 - Plugin 08 - Allarme pressione",
-   "versione": "1.0.14",
+   "versione": "3.0.0",
    "descrizione": "Quando l'avversario ti sta schiacciando davvero, in partita esce una striscia con ATTENZIONE e la barra del dominio calcolata sui dati veri degli ultimi 10 minuti. Ti avvisa anche quando ti aggredisce alto (PRESSING ALTO, con il nostro PPDA) e quando cambia atteggiamento o modulo.",
    "facoltativo": true,
    "automatico": false,
-   "data": "24/11/2026",
+   "data": "05/12/2026",
    "gioco": {
     "steamBuild": "26797085"
    },
    "pacchetto": {
-    "asset": "648f4ee08fed_plugin08.zip",
-    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/648f4ee08fed_plugin08.zip",
-    "dimensione": 190198,
-    "sha256": "648f4ee08fed3d53667604be769e8cc750a80085c7d99bce038a41b49c67df17"
+    "asset": "34147d67584a_plugin08.zip",
+    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/34147d67584a_plugin08.zip",
+    "dimensione": 203340,
+    "sha256": "34147d67584a73e7b7f9d52452597a56727c205cdf6872bb0e70b45d257adc5c"
    },
    "file": {
-    "FM27 - Plugin 08 - Allarme pressione/BeppEmre-FM27-Plugin08-AllarmePressione.dll": "ed52123825826b0469f8b8ee37c7dd44cc17d25b5d1366c2aa2b3b4800349332",
-    "FM27 - Plugin 08 - Allarme pressione/plugin.json": "610d97a65688f64bf5f2c5c8dea68abe0ea09cee0d317c84b7743e4f4f5bbf09",
-    "FM27 - Plugin 08 - Allarme pressione/LEGGIMI.txt": "0a1ccf4822bb471d58c7d4981bfd475a30aa5766533e7d015e4f668c3beff280"
+    "FM27 - Plugin 08 - Allarme pressione/BeppEmre-FM27-Plugin08-AllarmePressione.dll": "0c1a94f54bf3fa0669a25b92547e18269340e6eccd96675bd022056f384b1b3b",
+    "FM27 - Plugin 08 - Allarme pressione/plugin.json": "c1cd81d52a135c63c8d274bed90873ef9af8dce523ce99bc430b612439175c80",
+    "FM27 - Plugin 08 - Allarme pressione/LEGGIMI.txt": "da44735a76a48640253c80fc160bc05b66dbcdd98bc3f831477cc425f1609454"
    },
-   "sorgenti": "b239b13c1f7fc02302a4aba0180d715c0733beab8c428eeba8d2ed8b71aa0ec6",
+   "sorgenti": "ef4455635dfde58f75ce286a0a2865776489c15ea7b2d91179d0ad339492fa6f",
    "anteprime": [
     {
      "asset": "d8c841edcd5a_plugin08-1.jpg",
@@ -539,79 +539,30 @@
    ]
   },
   {
-   "id": "plugin09",
-   "numero": 9,
-   "nome": "Confronta giocatori con filtro dei ruoli",
-   "cartella": "FM27 - Plugin 09 - Ruoli e attributi chiave",
-   "versione": "1.0.1",
-   "descrizione": "In Confronta giocatori: scegli posizione, fase e ruolo e gli attributi chiave del ruolo (Fondamentali e Preferibili, calcolati dal gioco) si evidenziano per tutti e due i giocatori; differenze +N, statistiche del confronto e giocatore piu' adatto al ruolo.",
-   "facoltativo": true,
-   "automatico": false,
-   "data": "23/11/2026",
-   "gioco": {
-    "steamBuild": "26797085"
-   },
-   "pacchetto": {
-    "asset": "3e6d264c1ff8_plugin09.zip",
-    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/3e6d264c1ff8_plugin09.zip",
-    "dimensione": 82575,
-    "sha256": "3e6d264c1ff8ca76a227e5c1f69acdea31e4f0742b4fb884ad252c83944b7b22"
-   },
-   "file": {
-    "FM27 - Plugin 09 - Ruoli e attributi chiave/BeppEmre-FM27-Plugin09-RuoliAttributi.dll": "8797c244b06913468f97f6aff100cc110624650c10eb76ad00a563d91a01b986",
-    "FM27 - Plugin 09 - Ruoli e attributi chiave/plugin.json": "4820320371366551c93fa237b7adbb0d0da0f83187b83a58e68c2dca4d1c292f",
-    "FM27 - Plugin 09 - Ruoli e attributi chiave/LEGGIMI.txt": "811f95dc1a4c95a63670bd55f436d37fd4ad3922dc90cbbf30c2f4320f38aa4e"
-   },
-   "sorgenti": "e203ebf232580f7345965100099233b3e1736fed232664aa87120761d2c3f170",
-   "anteprime": [
-    {
-     "asset": "86c4a07c8289_plugin09-1.jpg",
-     "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/86c4a07c8289_plugin09-1.jpg",
-     "dimensione": 189099,
-     "sha256": "86c4a07c8289b0587eba8ab12f99a89435cb238f205f661d613868518d7fc252",
-     "sorgente_sha256": "ab14c7e5e8077e7ca24db73276569d2be40e663018ae2a7169c881ff9d20c500"
-    },
-    {
-     "asset": "957becc99814_plugin09-3.jpg",
-     "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/957becc99814_plugin09-3.jpg",
-     "dimensione": 199843,
-     "sha256": "957becc9981445218be0a9110c13fcdb9bef15c9cf3ac2ef71e169697b87c5e9",
-     "sorgente_sha256": "f4d0bfca920ffcf615e0c812dd6374a1c8e4353b78627f811cc31148ed2846f2"
-    },
-    {
-     "asset": "49da940328c7_plugin09-2.jpg",
-     "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/49da940328c7_plugin09-2.jpg",
-     "dimensione": 199056,
-     "sha256": "49da940328c7499c7898f27c18c07e345b1d9c8cf120939cfcc8435df8b23728",
-     "sorgente_sha256": "37ef0f697f488c39d5d646a9548f1e36a8a222869f4aafe5e9e9bb60c53937ba"
-    }
-   ]
-  },
-  {
    "id": "plugin10",
-   "numero": 10,
+   "numero": 9,
    "nome": "Loda e Critica",
-   "cartella": "FM27 - Plugin 10 - Loda e Critica",
-   "versione": "1.1.0",
+   "cartella": "FM27 - Plugin 09 - Loda e Critica",
+   "versione": "3.0.0",
    "descrizione": "In Allenamento individuale, vista Riassunto: loda o critica in un colpo i giocatori spuntati, oppure chi ha il voto dell'allenamento da una soglia in su o sotto. Prima mostra l'elenco da confermare, poi usa il dialogo vero del gioco giocatore per giocatore; chi è già stato lodato/criticato o non ha il voto viene saltato e spiegato nel riepilogo.",
    "facoltativo": true,
    "automatico": false,
-   "data": "01/12/2026",
+   "data": "05/12/2026",
    "gioco": {
     "steamBuild": "26797085"
    },
    "pacchetto": {
-    "asset": "a9bd22400bec_plugin10.zip",
-    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/a9bd22400bec_plugin10.zip",
-    "dimensione": 66905,
-    "sha256": "a9bd22400bec27ff929d9b0f59d876d7639a6bbabf02e5609b4f056fbb3ec6d2"
+    "asset": "097b9e19162a_plugin10.zip",
+    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/097b9e19162a_plugin10.zip",
+    "dimensione": 75758,
+    "sha256": "097b9e19162abadcef8d7e2bfba3ee63a0d9286fd17119ce0425cd5b2756a67f"
    },
    "file": {
-    "FM27 - Plugin 10 - Loda e Critica/BeppEmre-FM27-Plugin10-LodaCritica.dll": "2226cad9bb6ddb92264289e75a5443690dc29bfea4cd7517fa853b053704c21b",
-    "FM27 - Plugin 10 - Loda e Critica/plugin.json": "c979f86dde5376670a429fe755acd3d8ca3be7cfada15d52c8fdf1559f48949f",
-    "FM27 - Plugin 10 - Loda e Critica/LEGGIMI.txt": "0f9f0c00ca3bfc222dc04ddaf0454bb40d0389b40314851097f78540b69c272d"
+    "FM27 - Plugin 09 - Loda e Critica/BeppEmre-FM27-Plugin10-LodaCritica.dll": "c7518d6652d376a97caaca0fe6542e4a638fc7b162c95855b2ad26d778c8f1fd",
+    "FM27 - Plugin 09 - Loda e Critica/plugin.json": "0b7f2d3314d3574378910c1f468f6fc365b32bf92595d3f1718b5c27353e4e9d",
+    "FM27 - Plugin 09 - Loda e Critica/LEGGIMI.txt": "56de15cf511f42aba77bba1edc6376c19a607fc23a7c8531179fb0146d5cb171"
    },
-   "sorgenti": "fe04b89bb2f88011f3d578b99cb6d8212f373a3eb345e16b9222c4898433c1b3",
+   "sorgenti": "a780407477258ed3905608318b859062c6792867139c16d9ea1a6362e1e14fb5",
    "anteprime": [
     {
      "asset": "7cbe775d5900_plugin10-1.jpg",
@@ -651,30 +602,79 @@
    ]
   },
   {
-   "id": "auto99",
-   "numero": 99,
-   "nome": "Griglia",
-   "cartella": "FM27 - Plugin 99 - Griglia",
-   "versione": "1.0.0",
-   "descrizione": "",
-   "facoltativo": false,
-   "automatico": true,
-   "data": "21/11/2026",
+   "id": "plugin09",
+   "numero": 10,
+   "nome": "Confronta giocatori con filtro dei ruoli",
+   "cartella": "FM27 - Plugin 10 - Ruoli e attributi chiave",
+   "versione": "3.0.0",
+   "descrizione": "In Confronta giocatori: scegli posizione, fase e ruolo e gli attributi chiave del ruolo (Fondamentali e Preferibili, calcolati dal gioco) si evidenziano per tutti e due i giocatori; differenze +N, statistiche del confronto e giocatore piu' adatto al ruolo.",
+   "facoltativo": true,
+   "automatico": false,
+   "data": "05/12/2026",
    "gioco": {
     "steamBuild": "26797085"
    },
    "pacchetto": {
-    "asset": "d28718a3bd8a_auto99.zip",
-    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/d28718a3bd8a_auto99.zip",
-    "dimensione": 10339,
-    "sha256": "d28718a3bd8aae48f0bb626152048bd6c4dc8e7270a8e70ff3dacbd93294d2af"
+    "asset": "6c7d14dd07b4_plugin09.zip",
+    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/6c7d14dd07b4_plugin09.zip",
+    "dimensione": 92329,
+    "sha256": "6c7d14dd07b4e222e4e04b412aa525c8e764cda2245f02cd7b95500f04442543"
    },
    "file": {
-    "FM27 - Plugin 99 - Griglia/BeppEmre-FM27-Plugin99-Griglia.dll": "f73c6ea040e8a8956daaadb11ee3478376c4d865003c6974e96ba8d525f1211e",
-    "FM27 - Plugin 99 - Griglia/plugin.json": "318c475da25f6063e3a0a5fba33b650d5b70472e799b8aeb37cc4ee463f5b0ad",
-    "FM27 - Plugin 99 - Griglia/LEGGIMI.txt": "e955616098bee91e4c77feedfd9235674f39e147e99db9a1e1e0b69ca34930b5"
+    "FM27 - Plugin 10 - Ruoli e attributi chiave/BeppEmre-FM27-Plugin09-RuoliAttributi.dll": "7f1cab10731ae46f8a20f13a4a2068d8edcf3bb34e3d5a05a9ab1e3358e6948a",
+    "FM27 - Plugin 10 - Ruoli e attributi chiave/plugin.json": "aa4d67570564e7a8c379afb07d8d16e3840591ba5faa2c99db9ddedf53dfe206",
+    "FM27 - Plugin 10 - Ruoli e attributi chiave/LEGGIMI.txt": "b9c39e587339a00cfd50cd14ba07e37e83a3dfb6ec6c68577738df2dd8a6154e"
    },
-   "sorgenti": "e5d6b75a3ed33801477e5e1833b00a7e612fa016138b649663994f8b7d9e529c",
+   "sorgenti": "b095103c888bcd007504f6a011f874ae40bf65645603f55ef7e6bcee50fbae15",
+   "anteprime": [
+    {
+     "asset": "86c4a07c8289_plugin09-1.jpg",
+     "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/86c4a07c8289_plugin09-1.jpg",
+     "dimensione": 189099,
+     "sha256": "86c4a07c8289b0587eba8ab12f99a89435cb238f205f661d613868518d7fc252",
+     "sorgente_sha256": "ab14c7e5e8077e7ca24db73276569d2be40e663018ae2a7169c881ff9d20c500"
+    },
+    {
+     "asset": "957becc99814_plugin09-3.jpg",
+     "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/957becc99814_plugin09-3.jpg",
+     "dimensione": 199843,
+     "sha256": "957becc9981445218be0a9110c13fcdb9bef15c9cf3ac2ef71e169697b87c5e9",
+     "sorgente_sha256": "f4d0bfca920ffcf615e0c812dd6374a1c8e4353b78627f811cc31148ed2846f2"
+    },
+    {
+     "asset": "49da940328c7_plugin09-2.jpg",
+     "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/49da940328c7_plugin09-2.jpg",
+     "dimensione": 199056,
+     "sha256": "49da940328c7499c7898f27c18c07e345b1d9c8cf120939cfcc8435df8b23728",
+     "sorgente_sha256": "37ef0f697f488c39d5d646a9548f1e36a8a222869f4aafe5e9e9bb60c53937ba"
+    }
+   ]
+  },
+  {
+   "id": "auto99",
+   "numero": 99,
+   "nome": "Griglia",
+   "cartella": "FM27 - Plugin 99 - Griglia",
+   "versione": "3.0.0",
+   "descrizione": "",
+   "facoltativo": false,
+   "automatico": true,
+   "data": "05/12/2026",
+   "gioco": {
+    "steamBuild": "26797085"
+   },
+   "pacchetto": {
+    "asset": "7ef30bb16842_auto99.zip",
+    "url": "https://github.com/BeppEmre/HUB-FM27/releases/download/plugin/7ef30bb16842_auto99.zip",
+    "dimensione": 10562,
+    "sha256": "7ef30bb168423f63a1f4b931cd2fe57235353b27196be04141e9d324bf5e743a"
+   },
+   "file": {
+    "FM27 - Plugin 99 - Griglia/BeppEmre-FM27-Plugin99-Griglia.dll": "04689be35355507b599efbf5b20d02a6e4f71d1a3f5572adaa4f5154e7c79269",
+    "FM27 - Plugin 99 - Griglia/plugin.json": "2375f7bc399b3a396714825110fb58d16707eea23f4d504f8d11343eb7d6f5ad",
+    "FM27 - Plugin 99 - Griglia/LEGGIMI.txt": "eb843aca0fb9cfe7f1ad194bde15c937f26b523c20d08fceed7aaa583fb9b590"
+   },
+   "sorgenti": "00ce91ac3ff1485465a7f5eb6700e3f70d537c382fb42c4cd197fe8222d99fa2",
    "anteprime": []
   }
  ]
